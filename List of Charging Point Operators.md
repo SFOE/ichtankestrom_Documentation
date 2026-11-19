@@ -4,7 +4,7 @@
 
 | Party ID | Charging Point Operator | Start Date
 | --- | --- | --- 
-|  |  | 
+| FR*073 | Saascharge CSO | 29.10.2026
 |  |  | 
 |  |  |
 |  |  | 
