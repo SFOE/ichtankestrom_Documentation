@@ -83,6 +83,8 @@ The interface is publicly accessible. No authentication and no `Authorization` h
 Accept: application/json
 ```
 
+The interface can also be called directly from browser code on any website (CORS). All responses contain `Access-Control-Allow-Origin: *` and expose the pagination headers `Link`, `X-Total-Count` and `X-Limit` (`Access-Control-Expose-Headers`), so browser code can read them.
+
 ich-tanke-strom.ch returns the following status codes:
 
 | Situation | HTTP | OCPI status_code |
@@ -135,6 +137,8 @@ A list response also contains the following headers:
 | X-Limit | Integer | Always | Applied limit |
 
 If the `Link` header is missing, the last page has been reached. A page can contain fewer than `limit` objects, e.g. for very large objects.
+
+Since `X-Total-Count` is known after the first page, a client can also request the remaining pages in parallel (offsets `limit`, `2 × limit`, … up to `X-Total-Count`). In that case, check every page: if a page that is not the last one contains fewer than `limit` objects, request the missing objects from `offset` + number of returned objects, otherwise they are skipped. Keep the number of parallel requests small: all requests count towards the [rate limit](#rate-limit).
 
 #### Example
 Example with 2500 locations: every response contains `X-Total-Count: 2500` and `X-Limit: 1000`. The client follows the `Link` header until there is none.
