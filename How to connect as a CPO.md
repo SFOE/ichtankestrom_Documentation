@@ -13,6 +13,34 @@ The guide describes how to connect and deliver your data. It is available in fou
 * [Français](https://pubdb.bfe.admin.ch/fr/publication/download/12784)
 * [Italiano](https://pubdb.bfe.admin.ch/it/publication/download/12784)
 
+## Connecting via a hub or platform
+
+If you deliver data for several CPOs, for example as a roaming hub or a data platform, you register once and list every CPO you deliver data for in `roles` of your credentials object:
+
+* One entry per CPO with `"role": "CPO"`, the CPO's own `party_id` and `country_code`, and its name in `business_details.name`.
+* You can keep a role for your own platform in the list. A list that only contains `"role": "HUB"` is not accepted for data delivery.
+
+This follows OCPI 2.3.0, where hubs list the parties reachable through them in `roles`. ich-tanke-strom.ch expects the same for connections via OCPI 2.2.1.
+
+```json
+"roles": [
+  {
+    "role": "CPO",
+    "party_id": "ABC",
+    "country_code": "CH",
+    "business_details": { "name": "Example Charging AG" }
+  },
+  {
+    "role": "CPO",
+    "party_id": "XYZ",
+    "country_code": "DE",
+    "business_details": { "name": "Example Energie GmbH" }
+  }
+]
+```
+
+To add CPOs to an existing registration, send `PUT /ocpi/{version}/credentials` with your complete credentials object. The roles you send replace the registered ones, so include all of them. The response contains a new token for all further requests, and the previous token stops working immediately.
+
 ## Contact
 
 For questions about connecting, contact [ich-tanke-strom@bfe.admin.ch](mailto:ich-tanke-strom@bfe.admin.ch).
