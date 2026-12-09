@@ -10,7 +10,7 @@
 | CH*360 | [JOYA](https://joya.ch/de) (Energie 360) | 02.11.2026
 | CH*GFS | [JOYA](https://joya.ch/de) (GOFAST) | 02.11.2026
 | CH*SUI | [JOYA](https://joya.ch/de) (swisscharge) | 02.11.2026
-| CH*XAX | [JOYA](https://joya.ch/de)  (AXA) | 02.11.2026
+| CH*XAX | AXA | 02.11.2026
 | CH*MOV | [MOVE Mobility](https://move.ch/) | 02.11.2026
 | CH*TCS | [TCS](https://www.tcs.ch/fr/) | 02.11.2026 
 | CH*ECU | [eCarUp](https://web.ecarup.com/) | 04.11.2026 
