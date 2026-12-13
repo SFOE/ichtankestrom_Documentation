@@ -4,6 +4,12 @@ ich-tanke-strom.ch collects charging infrastructure data from Charge Point Opera
 
 ich-tanke-strom.ch requires data that complies with the **Open Charge Point Interface (OCPI)**. OCPI is a standardised, open communication protocol for electric mobility that enables data exchange between the different players in the charging infrastructure sector.
 
+## Role in the credentials
+
+Only CPOs can register. In the credentials handshake (`POST` or `PUT /ocpi/{version}/credentials`), `roles` must contain at least one entry with `"role": "CPO"`. Registrations without a CPO role, for example as `EMSP` or `NSP`, are rejected with OCPI status code `2001`.
+
+If you only want to use the data, you do not need an OCPI connection. Use the public API instead, see [How to query ich tanke strom](How%20to%20query%20ich%20tanke%20strom.md).
+
 ## Guide for CPOs
 
 The guide describes how to connect and deliver your data. It is available in four languages:
