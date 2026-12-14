@@ -18,4 +18,9 @@
 | CH*AVI | [Avia Switzerland](https://aviavolt.ch/) | 17.11.2026
 | CH*SHE | [Shell](https://www.shell.ch/) | 07.12.2026
 | CH*PLN | [Plenitude](https://eniplenitude.eu/) | 07.12.2026
-
+| CH*911 | [Porsche](https://shop.porsche.com/) | 10.12.2026
+| CH*EDH | [naturenergie](https://www.naturenergie-holding.ch/) | 10.12.2026
+| CH*LDL | [Lidl](https://www.lidl.ch/) | 10.12.2026
+| CH*FAS | [Fastned](https://www.fastnedcharging.com/hq/fastned-schweiz) | 10.12.2026
+| CH*ELC | [Electra](https://www.go-electra.com/en/) | 10.12.2026
+| CH*CPI | [ChargePoint](https://www.chargepoint.com/de-de/) | 10.12.2026
