@@ -24,4 +24,4 @@
 | CH*FAS | [Fastned](https://www.fastnedcharging.com/hq/fastned-schweiz) | 10.12.2026
 | CH*ELC | [Electra](https://www.go-electra.com/en/) | 10.12.2026
 | CH*CPI | [ChargePoint](https://www.chargepoint.com/de-de/) | 10.12.2026
-| CH*EVT | [EVtec](https://www.evtec.ch/) | 
+| CH*EVT | [EVTEC AG](https://www.evtec.ch/) | 11.12.2026
