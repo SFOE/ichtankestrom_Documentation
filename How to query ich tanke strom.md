@@ -173,7 +173,7 @@ A location describes a physical charging site with one or more charging points (
 #### Request
 
 ```
-GET https://api.emobility-prod.prometheon.bfe.admin.ch/ocpi/locations?limit=100
+GET https://api.emobility-prod.prometheon.bfe.admin.ch/ocpi/locations?limit=1000
 ```
 
 #### Response
