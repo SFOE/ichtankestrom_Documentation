@@ -19,7 +19,6 @@
 | CH*EVT | [EVTEC AG](https://www.evtec.ch/) | 15.12.2026
 | CH*MIG | [Migrol AG](https://www.migrol.ch/de/) | 15.12.2026
 | CH*PAR | [Partino](https://www.partino.ch/de/) | 16.12.2026
-| NL*ECO | [Eco-Movement](https://www.eco-movement.com/) | 16.12.2026
 | CH*BCK | [Backcharge](https://backcharge.de/) | 16.12.2026
 | CH*505 | [50five](https://50five.com/nl/en) | 16.12.2026
 | CH*SHE | [Shell](https://www.shell.ch/) | 16.12.2026
