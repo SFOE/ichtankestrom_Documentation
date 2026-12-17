@@ -1,4 +1,4 @@
-# List of Charging Point Operators (CPOs)
+# ListofChargingPointOperators(CPOs)
 
 ## CPOs connected with OCPI
 
